@@ -1,0 +1,16 @@
+EmployeeID,Name,Age,Department,Salary,Experience
+101,Aarav,25,IT,45000,2
+102,Ananya,28,HR,38000,4
+103,Rahul,30,IT,65000,6
+104,Meera,26,Finance,42000,3
+105,Arjun,35,IT,85000,10
+106,Sneha,29,HR,48000,5
+107,Kiran,32,Finance,60000,8
+108,Priya,24,IT,35000,1
+109,Vikram,40,Finance,95000,15
+110,Divya,27,Marketing,44000,3
+111,Rohan,31,Marketing,55000,7
+112,Keerthi,23,IT,32000,1
+113,Manoj,36,HR,72000,12
+114,Harika,28,Finance,50000,5
+115,Surya,33,IT,78000,9
